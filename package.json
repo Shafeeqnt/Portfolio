@@ -8,9 +8,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.4.21",
-    "gsap": "^3.12.5",
-    "lenis": "^1.1.4"
+    "vue": "3.4.21",
+    "gsap": "3.12.5",
+    "lenis": "1.1.4"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
